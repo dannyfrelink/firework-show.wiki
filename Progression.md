@@ -82,3 +82,6 @@ body>div:first-of-type::before {
     clip-path: polygon(0% 100%, 45% 0%, 55% 0%, 100% 100%, 0% 100%);
 }
 ```
+
+### Progression week 2:
+![Progression picture week 2](https://github.com/dannyfrelink/firework-show/blob/main/images/progressie-wiki1.png)
