@@ -84,4 +84,100 @@ body>div:first-of-type::before {
 ```
 
 ### Progression week 2:
-![Progression picture week 2](https://github.com/dannyfrelink/firework-show/blob/main/images/progressie-wiki1.png)
+![Progression picture week 2](https://github.com/dannyfrelink/firework-show/blob/main/images/progression-wiki1.png)
+
+## Week 3:
+With the basics of last week, I was able to create a lot more this week. I started off by focusing on the aesthetics of my creation. Therefore, I started to work on the background of my Eiffel tower. I wanted to create a nice scenery and decided to start by making some trees. Same as the Eiffel tower, I created the whole background in one div. After some struggling, I finished my first tree. Sadly, creating the other ones, wasn't as simple as duplicating and moving them a little further. I had to make sure that every individual tree had it's own positioning. Eventually the trees were done and I continued to work on a path that goes underneath the tower with grass on either side of it.
+
+![Progression picture 1 week 3](https://github.com/dannyfrelink/firework-show/blob/main/images/progression-wiki2.png)
+
+Since not everyone prefers the darker version of a website, I thought it would be nice to create a light version as well. With `prefers-color-scheme`, I created an individual version for the light and dark mode. In these version I just switched around the primary and secondary colour around the create a lighter or darker effect.
+
+![Progression picture 2 week 3](https://github.com/dannyfrelink/firework-show/blob/main/images/progression-wiki3.png)
+
+Of course, I couldn't just end on creating a nice scenery for my website. I had to continue working on my firework show as well. Since the beginning, I wanted to create a show that fires in a random order. Random isn't a thing in CSS, so I had to create my own randomness with `animation-delay` and `animation-duration`. After a long time, I finally got what I wanted and had created a (sort of) random firework show.
+
+![Progression picture 3 week 3](https://github.com/dannyfrelink/firework-show/blob/main/images/progression-wiki4.png)
+
+### Code firework show:
+
+```css
+body input[type="checkbox"]:checked ~ div div {
+    animation-name: 
+        bang,
+        transformBack;
+    animation-iteration-count: infinite;
+}
+
+body input[type="checkbox"]:checked ~ div:nth-of-type(3) div:first-of-type {
+    transform: translate(-397px, 286px);
+    animation-duration: 3.6s;
+    animation-delay: 
+        4s,
+        3s;
+}
+body input[type="checkbox"]:checked ~ div:nth-of-type(3) div:nth-of-type(2) {
+    transform: translate(-422px, 12px);
+    animation-duration: 2.3s;
+    animation-delay: 
+        1.2s,
+        0.5s;
+}
+body input[type="checkbox"]:checked ~ div:nth-of-type(3) div:last-of-type {
+    transform: translate(-285px, -211px);
+    animation-duration: 4.1s;
+    animation-delay: 
+        4s,
+        2.6s;
+}
+
+body input[type="checkbox"]:checked ~ div:nth-of-type(4) div:first-of-type {
+    transform: translate(397px, 286px);
+    animation-duration: 2.8s;
+    animation-delay: 
+        5s,
+        4.1s;
+} 
+body input[type="checkbox"]:checked ~ div:nth-of-type(4) div:nth-of-type(2) {
+    transform: translate(422px, 12px);
+    animation-duration: 1.8s;
+    animation-delay: 
+        3.4s,
+        2.8s;
+}
+body input[type="checkbox"]:checked ~ div:nth-of-type(4) div:last-of-type {
+    transform: translate(285px, -211px);
+    animation-duration: 4.6s;
+    animation-delay: 
+        5.7s,
+        4.4s;
+}
+
+@keyframes bang {
+    30% {
+        box-shadow: var(--boxShadowFirework);
+        background-color: white;
+    }
+    55% {
+        box-shadow: var(--boxShadowFirework);
+        background-color: white;
+        opacity: 0;
+    }
+    56% {
+        box-shadow: none;
+    }
+    100% {
+        opacity: 0;
+    }
+}
+
+@keyframes transformBack {
+    0% {
+        transform: translate(0px, 0px)  scale(0.2);
+        opacity: 1;
+    }
+    40% {
+        opacity: 1;
+    }
+}
+```
