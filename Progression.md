@@ -87,6 +87,7 @@ body>div:first-of-type::before {
 ![Progression picture week 2](https://github.com/dannyfrelink/firework-show/blob/main/images/progression-wiki1.png)
 
 ## Week 3:
+
 With the basics of last week, I was able to create a lot more this week. I started off by focusing on the aesthetics of my creation. Therefore, I started to work on the background of my Eiffel tower. I wanted to create a nice scenery and decided to start by making some trees. Same as the Eiffel tower, I created the whole background in one div. After some struggling, I finished my first tree. Sadly, creating the other ones, wasn't as simple as duplicating and moving them a little further. I had to make sure that every individual tree had it's own positioning. Eventually the trees were done and I continued to work on a path that goes underneath the tower with grass on either side of it.
 
 ![Progression picture 1 week 3](https://github.com/dannyfrelink/firework-show/blob/main/images/progression-wiki2.png)
@@ -181,3 +182,18 @@ body input[type="checkbox"]:checked ~ div:nth-of-type(4) div:last-of-type {
     }
 }
 ```
+
+## Week 4:
+
+This week was all about the finishing touches on my project. I wanted to spice things up with the fireworks that I have. For now I just had normal fireworks. Since I'm doing it around the Eiffel tower, I thought it would be cool to have some French theme fireworks. I adjusted the `box-shadow` so it made the shape of a baguette in the air. Then I added the colours of the French flag as the colours of the baguette.
+
+```css
+    box-shadow: -120px 80px red, -105px 70px red, -90px 60px red, -75px 50px red, -60px 50px red, -45px 50px red, -30px 50px red, -15px 50px red, -45px 30px white, -30px 20px white, -15px 10px white, 15px 0px white, 30px 0px white, 45px 0px white, 60px 0px white, 30px -20px white, 45px -30px white, 60px -40px white, 75px -50px blue, 90px -50px blue, 105px -50px blue, 120px -50px blue, 135px -50px blue, 105px -70px blue, 120px -80px blue, 135px -90px blue, 150px -100px blue,  165px -110px blue, 182px -110px blue, 195px -102px blue, 203px -88px blue, 204px -72px blue, 200px -56px blue, 185px -46px blue, 170px -36px blue, 155px -26px blue, 140px -16px blue, 125px -6px blue, 110px 6px blue, 95px 16px white, 80px 26px white, 65px 36px white, 50px 46px white, 35px 56px white, 20px 66px white, 5px 76px white, -10px 86px white, -25px 96px red, -40px 106px red, -55px 116px red, -70px 126px red, -85px 136px red, -102px 136px red, -117px 126px red, -125px 112px red, -126px 96px red;
+```
+
+I then decided to add a button so you can switch between the baguette fireworks or the normal fireworks. I did that by replacing my old custom property for the `box-shadow` with the new ones. When that was done, I did some finishing touches to make everything work as it should and then I was finished.
+
+### End result:
+
+![Normal Fireworks](https://github.com/dannyfrelink/firework-show/blob/main/images/progression-wiki5.png)
+![Baguette Fireworks](https://github.com/dannyfrelink/firework-show/blob/main/images/progression-wiki6.png)
